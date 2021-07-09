@@ -7,6 +7,10 @@
 - https://reactjs.org/docs/hooks-intro.html
 - https://dev.to/damcosset/how-to-create-custom-hooks-in-react-44nd
 
+## ECMAScript6
+
+- https://www.w3schools.com/js/js_es6.asp
+
 
 ## Array.from()
 

@@ -19,3 +19,8 @@
 ## Styled-Components
 
 - https://styled-components.com/docs
+
+## Use of Hooks
+
+- _useState_ 
+- _useCallBack_ https://dmitripavlutin.com/dont-overuse-react-usecallback/

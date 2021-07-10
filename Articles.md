@@ -1,3 +1,5 @@
+https://overreacted.io/making-setinterval-declarative-with-react-hooks/
+
 ## React Components and Props
 
 - https://reactjs.org/docs/components-and-props.html

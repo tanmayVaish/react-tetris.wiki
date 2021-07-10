@@ -25,3 +25,5 @@
 - _useState_ 
 - _useCallBack_ https://dmitripavlutin.com/dont-overuse-react-usecallback/
 - _useEffect_
+
+## .reduce()
